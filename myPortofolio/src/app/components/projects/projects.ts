@@ -66,6 +66,24 @@ export class Projects {
           'assets/FlightBookingCustomer5.png'
         ]
       },
+       {
+        id: 4,
+        name: 'ECommerce API ',
+        cover: 'assets/ECommerce.png', // ده المسار اللي في الصورة بتاعتك
+        GitHub: 'https://github.com/Abdelrahman-Mohamed-7/ECommerce-App',
+        description: 'Built an e-commerce solution with a RESTful ASP.NET Core Web API and aseparate Angular client that consumes it.Designed the data layer with Entity Framework Core and SQL Server using a layered architecture.',
+        images: [
+          'assets/EcommerceAPI.png',
+          'assets/EcommerceAPI1.png',
+          'assets/EcommerceAPI2.png',
+          'assets/ECommerce.png',
+          'assets/ECommerce1.png',
+          'assets/ECommerce2.png',
+          'assets/ECommerce3.png',
+          'assets/ECommerce4.png',
+          
+        ]
+      },
     ];
   }
 
